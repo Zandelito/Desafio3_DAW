@@ -1,0 +1,25 @@
+.country-list {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.country-list__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  flex: 1;
+  padding-right: 4px;
+}
+
+.country-list__empty {
+  padding: 40px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.country-list__empty strong {
+  color: var(--text-primary);
+}
